@@ -89,12 +89,12 @@ svg{
         top: -50px;
     }
 
-    .presentation > .longText{
+    /* .presentation > .longText{
         font-weight: 400;
         background: linear-gradient(to right, #592fff, #ffffff, rgb(180, 0, 0));
             -webkit-background-clip: text;
             color: transparent; 
-    } 
+    }  */
 }
 
 
@@ -355,3 +355,4 @@ a:hover{
 i.material-icons{
     font-size: 20px;
 }
+
